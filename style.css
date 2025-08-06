@@ -1,0 +1,231 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+/* Hero Section Start */
+.hero-section{
+    padding: 0px 180px;
+}
+.bg-img{
+    position: relative;
+    background-image: url(site-header.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 400px;
+}
+header{
+    padding: 0px 60px;
+    position: absolute;
+    top: 20px;
+    left: 0px;
+    right: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    background-color: #FFFFFF;
+    padding-top: 20px;
+}
+.logo{
+    padding-bottom: 5px;
+}
+nav{
+    padding-top: 10px;
+}
+nav ul{
+    display: flex;
+    gap: 30px;
+    list-style-type: none;   
+}
+.nav-link{
+    text-decoration: none;
+    color: #63688E;
+}
+.active{
+    color: #3d81cb;
+}
+.hero-heading{
+    display: flex;
+    flex-direction: column;
+    padding-top: 170px;
+    gap: 10px;
+    padding-left: 80px;
+}
+.hero-heading h1{
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.hero-heading p{
+    color: #63688E;
+}
+.button{
+    padding: 15px;
+    background-color: #3d81cb;
+    width: 120px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-family: sans-serif;
+    font-size: small;
+    border-radius: 2px;
+}
+/* Hero Section End */
+
+/* Work Section Start */
+.work-section{
+    padding: 50px 180px;
+}
+.work-heading{
+    font-size: 24px;
+    text-align: center;
+}
+.workfield{
+    display: flex;
+    gap: 20px;
+    padding: 50px 0px;
+    justify-content: space-evenly;
+}
+.work-field{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+.work-field img{
+    width: 120px;
+    height: 104px;
+}
+.work-field p{
+    text-align: center;
+    color: #63688E;
+    line-height: 26px;
+}
+/* Work Sec End */
+/* Author Sec */
+
+.author-section{
+    background-image: url(background-author.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 400px;
+    display: flex;
+}
+.author{
+    padding: 50px 180px;
+    width: 65%;
+}
+.author-title{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.author-title h4{
+    font-size: 24px;
+    font-weight: normal;
+}
+.author-title p{
+    color: #63688E;
+    line-height: 25px;
+}
+.author-ai{
+    display: flex;
+}
+.author-img{
+    padding-bottom: 20px;
+}
+/* Authors End */
+/* About Book */
+
+.about-section{
+    padding: 50px 180px;
+}
+.about-book{
+    display: flex;
+}
+/* about book end */
+/* new books */
+
+.new-books{
+    background-image: url(background-author.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 250px;
+    padding: 20px 0px;
+}
+.books{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    padding-top: 20px;
+}
+.books input{
+    min-width: 380px;
+    line-height: 48px;
+    padding: 0 25px;
+    border: 1px solid #ffffff;
+    font-weight: 400;
+    border-radius: 5px;
+    background-color: #ffffff;
+}
+.subs-btn{
+    margin-left: 10px;
+    background: #2978D3;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    border-radius: 5px;
+    line-height: 48px;
+    font-size: 14px;
+    font-family: "Rubik", sans-serif;
+    padding: 0px 38px;
+    cursor: pointer;
+    border: none;
+}
+::placeholder{
+    color: #2978D3;
+    opacity: 1;
+}
+/* New book end */
+/* Review Sec */
+
+.review-sec{
+   padding: 0px 180px; 
+   display: flex;
+   gap: 10px;
+}
+.review{
+    padding-top: 40px;
+}
+.review p{
+    color: #63688E;
+    line-height: 20px;
+}
+.watch-btn{
+    padding: 12px 24px;
+    background-color: #2978D3;
+    border: none;
+    color: white;
+}
+/* Review End */
+/* Contact Sec */
+
+.contact-sec{
+    background-image: url(background-author.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 450px;
+}
+.contact-title-form{
+    padding: 0px 180px; 
+    display: flex;
+    gap: 10px;
+    width: 50%;
+}
+.form{
+    width: 50%;
+}
